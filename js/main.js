@@ -501,9 +501,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 // A pre-formatted link from the left sidebar
                 pagePath = decodeURIComponent(href.substring(6));
             } else {
-                // A relative link from within the markdown content, like "Page.md" or "Folder/Page.md"
-                // The links in your wiki are root-relative (to the `docs` folder), so we just clean them up.
-                pagePath = href.replace(/\.md$/, ''); // Remove .md extension
+                // A link inside a page is relative to that page's folder, as on GitHub and as the page's images.
+                const parts = (appState.wiki.currentPage || '').split('/').slice(0, -1);
+                for (const part of href.split('#')[0].replace(/\.md$/, '').split('/')) {
+                    if (part === '..') parts.pop();
+                    else if (part && part !== '.') parts.push(part);
+                }
+                pagePath = parts.join('/');
             }
 
             // Construct the final URL hash
