@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Index for AI agents and crawlers: https://unofficialcrusaderpatch.com/llms.txt

@@ -1,0 +1,24 @@
+# Unofficial Crusader Patch
+
+> The Unofficial Crusader Patch (UCP) is a modding framework for Stronghold Crusader and Stronghold Crusader Extreme 1.41. UCP3 loads Lua extensions: modules, which may patch game code, and plugins, which add content and configuration. Players install it through the UCP3 GUI launcher and get extensions from the Extension Store.
+
+This site renders its pages with JavaScript. Wiki pages open at `https://unofficialcrusaderpatch.com/#wiki/<path>` and come from Markdown in [UCP-Wiki](https://github.com/UnofficialCrusaderPatch/UCP-Wiki); the links below are the Markdown sources.
+
+## Players
+
+- [Overview](https://unofficialcrusaderpatch.com/md/overview-en.md): what the UCP is and how to download it
+- [FAQ](https://unofficialcrusaderpatch.com/md/faq-en.md): common questions
+- [Getting started](https://raw.githubusercontent.com/UnofficialCrusaderPatch/UCP-Wiki/main/docs/User-Guides/Getting-Started.md): installation, configuration and recommended setups (`#wiki/User-Guides/Getting-Started`)
+- [Installation](https://raw.githubusercontent.com/UnofficialCrusaderPatch/UCP-Wiki/main/docs/User-Guides/Getting-Started/Installation.md): launcher and framework install (`#wiki/User-Guides/Getting-Started/Installation`)
+
+## Extension authors and AI agents
+
+- [Creating extensions](https://raw.githubusercontent.com/UnofficialCrusaderPatch/UCP-Wiki/main/docs/Modding-with-UCP/Creating-Extensions.md): plugins vs. modules, guides and owner modules to reuse (`#wiki/Modding-with-UCP/Creating-Extensions`)
+- [Extension file reference](https://raw.githubusercontent.com/UnofficialCrusaderPatch/UCP-Wiki/main/docs/Modding-with-UCP/Creating-Extensions/Extension-File-Reference.md): `definition.yml`, `options.yml`, `config.yml`, `locale/` and other files (`#wiki/Modding-with-UCP/Creating-Extensions/Extension-File-Reference`)
+- [UCP agent guide](https://raw.githubusercontent.com/UnofficialCrusaderPatch/ucp-agent-guide/main/AGENTS.md): framework API, sandbox, Store packaging, version and Store rules
+- [Extension Store](https://github.com/UnofficialCrusaderPatch/UCP3-extensions-store): recipe of published extensions, one branch per framework version
+
+## Optional
+
+- [Wiki llms.txt](https://raw.githubusercontent.com/UnofficialCrusaderPatch/UCP-Wiki/main/llms.txt): the wiki's own index
+- [Changelog](https://raw.githubusercontent.com/UnofficialCrusaderPatch/UCP-Wiki/main/docs/Changelog.md): changes per UCP release (`#wiki/Changelog`)
